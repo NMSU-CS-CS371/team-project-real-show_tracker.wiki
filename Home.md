@@ -19,7 +19,7 @@ Users might forget episode progress across platforms, miss the release of new co
 * Clean and simple UI without sacrificing functionality
 * Integrated social features
 ### User-based design:
-* Needs to be simple for people of any level of tech background
+* Needs to be simple for people of any level of tech background, but have advanced options for more experienced users.
 * It should be easy to add or track a show (don't want to take 100 steps to do 1 thing)
 * Should work well on mobile devices because people will typically have their phone while watching TV, not a computer.
 
