@@ -22,6 +22,15 @@ Users might forget episode progress across platforms, miss the release of new co
 * Needs to be simple for people of any level of tech background, but have advanced options for more experienced users.
 * It should be easy to add or track a show (don't want to take 100 steps to do 1 thing)
 * Should work well on mobile devices because people will typically have their phone while watching TV, not a computer.
+* The most recently watched show should be immediately available upon launch.
+
+<br> <br>
+
+## Example User Stories:
+* As a **new user**, I want to create an account so that I can save and track the shows/movies that I watch across multiples sessions.
+* As a **returning user**, I want to log in to my account so that I can access my lists of show or movies and track relevant information.
+* As a **user**, I want to search for Movies and TV shows by title so that I can add what I watch to my tracker.
+* As a **user**, I want to be able to mark something as watched/unwatched so that I track my progress through a series or collection.
 
 <br> <br>
 
