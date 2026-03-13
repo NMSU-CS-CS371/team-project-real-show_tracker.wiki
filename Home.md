@@ -50,3 +50,143 @@ This tool will allow users to:
 * rate individual episodes and log their opinions
 
 The forseable challenges include creating a strong UI _(intuitive, scalable with large lists, works well with different devices, etc.)_ and support multiple streaming services.
+
+# Domain Model:
+
+The domain focuses on tracking movies, tv shows, and anime (including their episodes) for users. The domain model captures the essential entities, their attributes, and relationships in the problem space.
+
+
+## Domain Entities and Their Attributes
+
+- **User** – a person who tracks shows and episodes.  
+  - **Attributes:**  
+    - username
+    - email
+    - dateJoined
+    - watchLists
+- **watchLists** – a collection of movies and/or shows.
+    - shows
+    - movies
+    - completionRate
+
+- **Movie**
+  - **Attributes:**  
+    - title
+    - description 
+    - director
+    - releaseYear
+    - totalRuntime
+    - hasWatched and dateWatched
+
+- **Show** – a television series, which may have multiple seasons.  
+  - **Attributes:**  
+    - title
+    - description 
+    - releaseDate 
+    - seasonCount
+    - episodeCount
+    - totalRuntime
+    - completionPercentage
+
+- **Season** – a collection of episodes within a show.  
+  - **Attributes:**  
+    - seasonNumber
+    - releaseYear
+
+- **Episode** – an individual installment of a season.  
+  - **Attributes:**  
+    - episodeNumber (for overall show and current season)
+    - title
+    - runtime
+    - hasWatched
+- **Genre** – a category describing a show.  
+  - **Attributes:**  
+    - name
+
+- **Rating** – a score or review provided by a user for a show or episode.  
+  - **Attributes:**  
+    - score 
+
+## Relationships Between Entities
+
+- **User has WatchLists** – each user has one or more watchLists.  
+- **WatchLists contain Shows and Movies** – a watchList can contain multiple shows and movies.  
+- **Show has Seasons** – a show contains at least 1 season (composition).  
+- **Season has Episodes** – a season contains at least 1 episode (composition).  
+- **Show belongs to Genres** – a show can belong to multiple genres, and a genre can include multiple shows (many-to-many).  
+- **User rates Shows, Movies, or Episodes** – users can provide ratings for content they have watched/logged.  
+
+
+## UML Class Diagram
+UML diagram created and exported using _**app.smartdraw.com**_. _'mermaid'_ format conversion performed using GPT-5 mini _(3/13/2026, M.N.)_
+```mermaid
+classDiagram
+    %% Classes
+    class User {
+        +username
+        +email
+        +dateJoined
+        +watchLists
+    }
+
+    class WatchLists {
+        +shows
+        +movies
+        +completionRate
+    }
+
+    class Movie {
+        +title
+        +description
+        +director
+        +releaseYear
+        +totalRuntime
+        +hasWatched
+        +dateWatched
+    }
+
+    class Show {
+        +title
+        +description
+        +releaseDate
+        +seasonCount
+        +episodeCount
+        +totalRuntime
+        +completionPercentage
+    }
+
+    class Season {
+        +seasonNumber
+        +releaseYear
+    }
+
+    class Episode {
+        +episodeNumber
+        +title
+        +runtime
+        +hasWatched
+    }
+
+    class Genre {
+        +name
+    }
+
+    class Rating {
+        +score
+    }
+
+    %% Relationships
+    User "1" -- "0..*" WatchLists : has
+    WatchLists "1" -- "0..*" Show : contains
+    WatchLists "1" -- "0..*" Movie : contains
+    Show "1" o-- "1..*" Season : has
+    Season "1" o-- "1..*" Episode : has
+    Show "1" -- "0..*" Genre : belongs to
+    User "1" -- "0..*" Rating : rates
+    Rating "1" -- "0..1" Show : for
+    Rating "1" -- "0..1" Movie : for
+    Rating "1" -- "0..1" Episode : for
+
+``` <br>
+
+---
