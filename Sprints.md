@@ -20,6 +20,8 @@ Josue recorded all of the tasks that needed to be produced for this and created 
 > * Matt: 30%
 > * Scottie: 30%
 
+### Sprint Reflection:
+
 ### It took a while for progress to start being made because the first several minutes were spent brainstorming and getting all members on the same page. We will come to the next sprint prepared with a task-pool and task designation
 
 _________________________________________________________________________________________________________________________________________________________
@@ -28,23 +30,30 @@ ________________________________________________________________________________
 
 ### Sprint 2 (3/26/2026):
 
-**Sprint Goals:**
+### **Sprint Goals:**
+
 By the end of the second sprint, we aim to transition away from terminal-based Java console inputs and local file writing. The primary goal is to integrate our separate, moving parts into a unified, lightweight web dashboard mockup (HTML/CSS/JS). This slice will demonstrate real-time data fetching from an external API (OMDb) and render it visually alongside a mutable watchlist state, paving the way for a fully cohesive architecture in Sprint 3.
 
-**Sprint Scrum Master:**
+### **Sprint Scrum Master:**
+
 Matt is taking the role of Scrum Master for this sprint. He has helped define the scope of the web dashboard transition, managed the task delegation across the three technical domains (UI, State, API), and ensured the team is meeting the core functionality required for the demo.
 
-**Sprint Technical Lead:**
+### **Sprint Technical Lead:**
+
 Scottie is taking the role of Technical Lead for this sprint. He led the shift toward the unified web architecture, handled the OMDb API integration and data parsing logic, and is ensuring that the separate frontend components will merge correctly into the monolithic demo file.
 
-**Sprint Velocity:**
+### **Sprint Velocity:**
+
 *Points calculation TBA*
 
-**Team Performance:**
+### **Team Performance:**
+
 Matt focused on the HTML structure and CSS styling for the new web dashboard, establishing the visual layout. Josue managed the client-side state logic, ensuring that DOM manipulation and watchlist tracking functioned correctly. Scottie handled the data architecture, migrating the project from local .json/SQL writing to live API fetching and manual entry fallback logic.
+
 * **Matt:** 40%
 * **Scottie:** 30%
 * **Josue:** 30%
 
-**Sprint Reflection:**
+### **Sprint Reflection:**
+
 This sprint was a major pivoting point. A significant challenge was realizing our initial backend/console approach was becoming too disjointed, with team members working in silos on different data formats (Java/SQL vs. .json). Shifting to a single, unified web mockup allowed us to quickly see our code working together visually. For Sprint 3, our main focus will be breaking this monolithic file into proper modular components (separate HTML, CSS, and JS) and solidifying the persistent data storage now that the frontend is cohesive.
