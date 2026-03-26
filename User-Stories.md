@@ -24,3 +24,7 @@
 ### 6.0: Export History
 * **Elaboration:** To avoid complex cloud database hosting, this allows users to save their data locally as a CSV or Text file.
 * **Acceptance Test:** Click the "Export" button. A file named `my_shows.csv` should download containing the names and ratings of all tracked shows.
+
+
+
+UPDATE: Added missing Elaborations and Acceptance Tests for stories 2.0, 3.0, and 5.0 to meet grading requirements. Refined all story details to accurately reflect our new Sprint 2 web UI and OMDb API architecture instead of the original Java console scope.
