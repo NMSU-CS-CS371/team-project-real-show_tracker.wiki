@@ -23,17 +23,8 @@ Josue recorded all of the tasks that needed to be produced for this and created 
 ### It took a while for progress to start being made because the first several minutes were spent brainstorming and getting all members on the same page. We will come to the next sprint prepared with a task-pool and task designation
 
 _________________________________________________________________________________________________________________________________________________________
-```python?code_reference&code_event_index=1
-print("Acknowledged. Formatting Sprint 2 wiki update.")
 
-```
-```text?code_stdout&code_event_index=1
-Acknowledged. Formatting Sprint 2 wiki update.
 
-```
-Here is the formatted text for your Sprint 2 update. You can copy and paste this directly onto your GitHub Wiki page, right below the existing Sprint 1 section.
-
-***
 
 ### Sprint 2 (3/26/2026):
 
