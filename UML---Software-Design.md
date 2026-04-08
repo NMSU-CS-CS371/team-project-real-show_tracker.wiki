@@ -1,5 +1,5 @@
 ![alt](url)
-<img width="4264" height="7545" alt="Frontend SPA and Backend-2026-04-08-173006 (1)" src="https://github.com/user-attachments/assets/de93825e-0810-41eb-a144-7ee39d1f713f" />
+<img width="569" height="1033" alt="image" src="https://github.com/user-attachments/assets/190f9774-3268-4c95-8986-2335029bab71" />
 
 Our objective is transitioning from a detached console application to a fully decoupled Client-Server architecture. Looking at the UML diagram, we have two distinct namespaces. The top half is the Frontend Single Page Application. The root is the App class, which acts as the strict lifecycle container for our user interfaces using composition. Below that, the TrackerDashboard handles list state, and the SearchUI manages queries. Neither touches data directly. Instead, they associate with the ApiClient. This is our first Singleton. It centralizes all network configurations—like CORS, auth tokens, and fetch logic—ensuring the UI components remain completely agnostic to the backend implementation.
 
